@@ -1,0 +1,9 @@
+# VS Code settings
+.vscode/
+
+# Virtual environment
+env/
+
+# Python cache
+__pycache__/
+*.pyc
